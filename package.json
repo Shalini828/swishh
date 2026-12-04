@@ -1,0 +1,31 @@
+{
+  "name": "swishh",
+  "version": "0.0.1",
+  "description": "Before you write code: is the issue free, where do I change, what will reviewers expect? Before you push: does my branch meet this repo's rules?",
+  "type": "module",
+  "bin": {
+    "swishh": "dist/cli.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^15.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "tsup": "^9.0.0",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  }
+}
